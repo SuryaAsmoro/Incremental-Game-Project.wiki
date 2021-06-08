@@ -14,9 +14,9 @@ b) Incermental Tap
 c) Resource Upgrade and Resource Unlock
 d) Achievement
 e) Online player data storage
-
-
-
+ 
+ 
+ 
 ## 2. Technical Overview
 ### 2.1 Target System Requirements
 Platform/OS: Android 4.1 API Level 16
@@ -40,3 +40,4 @@ Programming language => C#
 
 
 ## 3. Technical Feature
+### Auto-Collect System
