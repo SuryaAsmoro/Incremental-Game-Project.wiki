@@ -57,3 +57,5 @@ menggunakan fungsi raycast bawaan unity merupakan pilihan yang paling tepat untu
 ## 4. Technical Design
 ### Class Diagram
 ![](https://drive.google.com/file/d/10sigHQZmZxRRz4Po8C35iacLLmPQvEg4/view?usp=sharing)
+
+###
