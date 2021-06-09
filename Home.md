@@ -40,4 +40,18 @@ Programming language => C#
 
 
 ## 3. Technical Feature
-### Auto-Collect System
+### 3.1 Auto-Collect System
+Pada game ini developer akan membuat sistem auto collect yang akan mengenerate resource berupa gold ketika player men-tap layar. angka dari jumlah resource yang didapat akan muncul pada posisi dimana player melakukan tap.
+
+### 3.1.1 menggunakan fungsi Raycast dari package Unity.Engine
+fungsi raycast digunakan untuk mengetahui posisi tap dari player. Inheritance dari class Pointer juga digunakan
+
+### 3.1.2 Solusi 2
+membuat script untuk menentukan posisi click yang didapat dari player secara custom.
+
+### 3.1.3 Selected Implementation
+menggunakan fungsi raycast bawaan unity merupakan pilihan yang paling tepat untuk saat ini. faktor utamanyaselain kemudahan adalah karena waktu yang terbatas. cara ini juga memungkinkan lebih banyak fiur lain yang dapat dikembangkan.
+
+ 
+
+3.1.1 
